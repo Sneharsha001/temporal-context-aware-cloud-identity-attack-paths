@@ -350,6 +350,8 @@ def cmd_import_pmapper(args: argparse.Namespace) -> int:
     from arf_rt.adapters.scenario_builder import build_and_save
     from arf_rt.adapters.pmapper import translate_from_file
 
+import utils.transport
+import utils.session
     # Build objectives from --start/--target if provided
     objectives = None
     objectives_path = getattr(args, "objectives", None)
