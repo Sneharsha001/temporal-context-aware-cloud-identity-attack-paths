@@ -30,6 +30,8 @@ from arf_rt.temporal.cloudtrail_parser import extract_hints_from_log
 from arf_rt.temporal.config import TemporalConfig
 from arf_rt.temporal.evaluator import TemporalEvaluator
 from arf_rt.temporal.window_analyzer import (
+import utils.transport
+import utils.session
     detect_burst,
     detect_cross_account_reuse,
     detect_impossible_concurrency,
