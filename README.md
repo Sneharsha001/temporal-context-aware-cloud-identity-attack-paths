@@ -1,4 +1,4 @@
-# ARF-RT — Risk Topology Engine....
+# ARF-RT — Risk Topology Engine
 
 [![ARF-RT CI](https://github.com/Sneharsha001/temporal-context-aware-cloud-identity-attack-paths/actions/workflows/ci.yml/badge.svg)](https://github.com/Sneharsha001/temporal-context-aware-cloud-identity-attack-paths/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
